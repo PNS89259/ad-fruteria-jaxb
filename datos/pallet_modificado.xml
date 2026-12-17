@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Pallet xmlns="http://example.com/frutas" id="Pallet001" pesoTotal="150.5" destino="Almacén Norte" fechaEnvio="2024-04-20">
+    <Caja id="Caja002" peso="100.5" material="Plástico" color="Verde">
+        <Fruta nombre="Banana" cantidad="200" peso="0.15" madurez="Baja" origen="Ecuador"/>
+        <Fruta nombre="Kiwi" cantidad="150" peso="0.3" madurez="Alta" origen="Nueva Zelanda"/>
+    </Caja>
+    <Caja id="Caja003" peso="75.0" material="Madera" color="Natural">
+        <Fruta nombre="Naranja" cantidad="100" peso="0.2" madurez="Alta" origen="México"/>
+        <Fruta nombre="Limón" cantidad="150" peso="0.15" madurez="Media" origen="España"/>
+    </Caja>
+</Pallet>

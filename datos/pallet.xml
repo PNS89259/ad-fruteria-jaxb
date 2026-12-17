@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- PROYECTO → fichero nuevo: datos/pallet.xml -->
+<Pallet xmlns="http://example.com/frutas"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+
+        id="Pallet001"
+        pesoTotal="150.5"
+        destino="Almacén Central"
+        fechaEnvio="2024-04-20">
+    <Caja id="Caja001" peso="50.0" material="Cartón" color="Marrón">
+        <Fruta nombre="Manzana" cantidad="100" peso="0.2" madurez="Alta" origen="España"/>
+        <Fruta nombre="Pera" cantidad="80" peso="0.25" madurez="Media" origen="Italia"/>
+    </Caja>
+    <Caja id="Caja002" peso="100.5" material="Plástico" color="Verde">
+        <Fruta nombre="Banana" cantidad="200" peso="0.15" madurez="Baja" origen="Ecuador"/>
+        <Fruta nombre="Kiwi" cantidad="150" peso="0.3" madurez="Alta" origen="Nueva Zelanda"/>
+    </Caja>
+</Pallet>
