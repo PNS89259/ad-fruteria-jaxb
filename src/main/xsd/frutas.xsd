@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- PROYECTO → fichero nuevo: src/main/xsd/frutas.xsd -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://example.com/frutas"
+           xmlns="http://example.com/frutas"
+           elementFormDefault="qualified">
+
+    <!-- Elemento raíz: Pallet -->
+    <xs:element name="Pallet" type="Pallet"/>
+
+    <!-- Definición del tipo Pallet -->
+    <xs:complexType name="Pallet">
+        <xs:sequence>
+            <xs:element name="Caja" type="Caja" maxOccurs="unbounded"/>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:string" use="required"/>
+        <xs:attribute name="pesoTotal" type="xs:decimal" use="required"/>
+        <xs:attribute name="destino" type="xs:string" use="optional"/>
+        <xs:attribute name="fechaEnvio" type="xs:date" use="optional"/>
+    </xs:complexType>
+
+    <!-- Definición del tipo Caja -->
+    <xs:complexType name="Caja">
+        <xs:sequence>
+            <xs:element name="Fruta" type="Fruta" maxOccurs="unbounded"/>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:string" use="required"/>
+        <xs:attribute name="peso" type="xs:decimal" use="required"/>
+        <xs:attribute name="material" type="xs:string" use="optional"/>
+        <xs:attribute name="color" type="xs:string" use="optional"/>
+    </xs:complexType>
+
+    <!-- Definición del tipo Fruta -->
+    <xs:complexType name="Fruta">
+        <xs:attribute name="nombre" type="xs:string" use="required"/>
+        <xs:attribute name="cantidad" type="xs:integer" use="required"/>
+        <xs:attribute name="peso" type="xs:decimal" use="optional"/>
+        <xs:attribute name="madurez" type="xs:string" use="optional"/>
+        <xs:attribute name="origen" type="xs:string" use="optional"/>
+    </xs:complexType>
+
+</xs:schema>
